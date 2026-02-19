@@ -1,0 +1,135 @@
+[
+  {
+    "category": "Ethics Frameworks",
+    "items": [
+      {
+        "title": "The Ethics of Artificial Intelligence",
+        "author": "Nick Bostrom & Eliezer Yudkowsky",
+        "url": "https://www.nickbostrom.com/ethics/artificial-intelligence.pdf",
+        "description": "Foundational paper on AI alignment, value loading, and the ethical implications of advanced AI systems."
+      },
+      {
+        "title": "EU AI Act — Full Text",
+        "author": "European Parliament",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1689",
+        "description": "The world's first comprehensive AI regulation, establishing a risk-based framework for AI governance."
+      },
+      {
+        "title": "Constitutional AI: Harmlessness from AI Feedback",
+        "author": "Anthropic",
+        "url": "https://arxiv.org/abs/2212.08073",
+        "description": "Anthropic's paper describing Constitutional AI, a method for training AI systems to be helpful, harmless, and honest."
+      },
+      {
+        "title": "OECD AI Principles",
+        "author": "OECD",
+        "url": "https://oecd.ai/en/ai-principles",
+        "description": "The first intergovernmental standard on AI, endorsed by 42+ countries, covering trustworthy AI principles."
+      }
+    ]
+  },
+  {
+    "category": "Landmark Papers",
+    "items": [
+      {
+        "title": "Attention Is All You Need",
+        "author": "Vaswani et al., Google Brain (2017)",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "description": "The paper that introduced the Transformer architecture, underpinning virtually all modern LLMs."
+      },
+      {
+        "title": "Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification",
+        "author": "Buolamwini & Gebru, MIT Media Lab (2018)",
+        "url": "http://proceedings.mlr.press/v81/buolamwini18a.html",
+        "description": "Groundbreaking study demonstrating racial and gender bias in commercial facial analysis systems."
+      },
+      {
+        "title": "Stochastic Parrots: On the Dangers of Very Large Language Models",
+        "author": "Bender et al. (2021)",
+        "url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+        "description": "Influential FAccT paper questioning whether LLMs 'understand' language or merely reproduce statistical patterns."
+      },
+      {
+        "title": "GPTs are GPTs: Labor Market Impact of LLMs",
+        "author": "Eloundou et al., OpenAI & UPenn (2023)",
+        "url": "https://arxiv.org/abs/2303.10130",
+        "description": "Analysis of which occupations are most exposed to automation from large language models."
+      }
+    ]
+  },
+  {
+    "category": "Books",
+    "items": [
+      {
+        "title": "Power and Progress: Our Thousand-Year Struggle Over Technology and Prosperity",
+        "author": "Daron Acemoglu & Simon Johnson",
+        "url": "https://www.basicbooks.com/titles/daron-acemoglu/power-and-progress/9781541702530/",
+        "description": "A sweeping historical argument that technological progress doesn't automatically improve lives — the distribution of benefits is a political choice."
+      },
+      {
+        "title": "Atlas of AI",
+        "author": "Kate Crawford",
+        "url": "https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/",
+        "description": "Maps the physical, political, and environmental costs hidden behind AI systems — from mines to data centers to gig workers."
+      },
+      {
+        "title": "Weapons of Math Destruction",
+        "author": "Cathy O'Neil",
+        "url": "https://www.penguinrandomhouse.com/books/241363/weapons-of-math-destruction-by-cathy-oneil/",
+        "description": "How big data models amplify inequality and threaten democracy, told through vivid case studies."
+      },
+      {
+        "title": "Human Compatible: AI and the Problem of Control",
+        "author": "Stuart Russell",
+        "url": "https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/",
+        "description": "A leading AI researcher's case for why we must rethink AI's objective function to ensure it remains beneficial."
+      }
+    ]
+  },
+  {
+    "category": "Documentaries & Media",
+    "items": [
+      {
+        "title": "Coded Bias",
+        "author": "Dir. Shalini Kantayya (2020)",
+        "url": "https://www.codedbias.com/",
+        "description": "Documentary following Joy Buolamwini's investigation of facial recognition bias and the fight for AI accountability legislation."
+      },
+      {
+        "title": "iHuman",
+        "author": "Dir. Tonje Hessen Schei (2019)",
+        "url": "https://ihuman-film.com/",
+        "description": "Explores the societal implications of artificial intelligence, including surveillance, data harvesting, and the erosion of privacy."
+      },
+      {
+        "title": "80,000 Hours Podcast — AI Safety Episodes",
+        "author": "80,000 Hours",
+        "url": "https://80000hours.org/podcast/",
+        "description": "Deep-dive conversations with leading AI safety researchers on existential risk, alignment, and what careers matter most."
+      }
+    ]
+  },
+  {
+    "category": "Tools & Demos",
+    "items": [
+      {
+        "title": "AI Incident Database",
+        "author": "Responsible AI Collaborative",
+        "url": "https://incidentdatabase.ai/",
+        "description": "Crowdsourced database of AI failures and harms in the real world — an essential resource for understanding where AI goes wrong."
+      },
+      {
+        "title": "Model Cards (Google)",
+        "author": "Google Research",
+        "url": "https://modelcards.withgoogle.com/",
+        "description": "A framework for documenting AI model capabilities, limitations, and intended use cases."
+      },
+      {
+        "title": "Hugging Face Model Hub",
+        "author": "Hugging Face",
+        "url": "https://huggingface.co/models",
+        "description": "Repository of thousands of open-source AI models — essential for understanding what's publicly available and how it's being used."
+      }
+    ]
+  }
+]

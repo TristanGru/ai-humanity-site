@@ -1,0 +1,57 @@
+---
+title: "Bias in Facial Recognition Systems"
+date: "2026-02-10"
+tags: ["ethics", "computer vision", "bias", "policy"]
+summary: "An analysis of racial and gender bias in commercial facial recognition APIs, examining why these systems fail across demographic groups and what regulatory responses are emerging."
+---
+
+## Overview
+
+Facial recognition technology has become ubiquitous — embedded in smartphones, deployed at airports, and increasingly used in law enforcement. Yet a growing body of research reveals that these systems perform dramatically worse for certain demographic groups, raising profound questions about fairness, accountability, and civil liberties.
+
+## Key Findings
+
+Studies by researchers at MIT Media Lab and the National Institute of Standards and Technology (NIST) found that commercial facial recognition systems exhibited significant disparities across race and gender:
+
+- **Error rates up to 34%** higher for darker-skinned women compared to lighter-skinned men in some systems
+- **False positive rates** (incorrectly matching an innocent person to a criminal) were up to 100 times higher for Black and Asian faces compared to white faces in some FBI-evaluated algorithms
+- **Gender classification errors** were concentrated among darker-skinned women
+
+## Why Does Bias Emerge?
+
+The root causes are structural and intertwined:
+
+1. **Training data imbalances**: Most large facial recognition datasets over-represent white male faces. A system trained predominantly on such data will generalize poorly to underrepresented groups.
+
+2. **Proxy discrimination**: Even "race-neutral" features like skin tone, facial geometry, and lighting contrast can function as proxies for race, baking bias into the model architecture itself.
+
+3. **Benchmark blindness**: Systems are often evaluated on benchmark datasets that mirror the same demographic imbalances as the training data, masking real-world performance disparities.
+
+4. **Feedback loops**: When biased systems are deployed in law enforcement, they generate more scrutiny of already over-policed communities, creating data that reinforces the original bias.
+
+## Case Study: Wrongful Arrests
+
+At least three documented cases in the United States (2020–2023) involved Black men being wrongfully arrested based on facial recognition misidentification. In each case, the technology surfaced a false match; human investigators failed to apply sufficient scrutiny; and the individual spent days in custody before the error was discovered.
+
+These cases illustrate that algorithmic bias is not merely a technical abstraction — it has concrete, life-altering consequences for real people.
+
+## Policy Responses
+
+The regulatory landscape is evolving rapidly:
+
+- **EU AI Act (2024)**: Classifies real-time biometric identification in public spaces as "high-risk," requiring strict conformity assessments. Bans some uses outright.
+- **US Federal Level**: No comprehensive federal law yet, but FTC has brought enforcement actions for deceptive marketing of facial recognition accuracy.
+- **City-Level Bans**: San Francisco, Boston, and several other cities have banned government use of facial recognition.
+- **NIST FRVT**: The Face Recognition Vendor Test provides independent benchmarking, though vendors self-select into testing.
+
+## My Analysis
+
+The bias problem in facial recognition is not simply a "data problem" that can be fixed by adding more diverse images to a training set. It reflects deeper issues: Who builds these systems? Who profits from them? Who bears the risks?
+
+When the populations most harmed by false positives are precisely those with the least power to contest wrongful police action, the technology becomes an instrument of structural inequality. Accuracy improvements alone cannot resolve this — we need robust oversight, mandatory bias audits, clear liability for vendors, and meaningful consent frameworks before deploying these systems in high-stakes contexts.
+
+## Sources
+
+- Buolamwini, J., & Gebru, T. (2018). Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification.
+- NIST FRVT (2019). Face Recognition Vendor Test Part 3: Demographic Effects.
+- Garvie, C. (2022). Garbage In, Garbage Out: Face Recognition on Flawed Data. Georgetown Law Center on Privacy & Technology.
